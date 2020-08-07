@@ -5,6 +5,7 @@ GameShop customers use the application to:
 * "Check-in" to a store (meaning that they have physically visited the store
 * Pre-order/Special Order items from the store
 
+[Details](https://github.com/basilard99/yahcp/wiki/User-Dashboard)
 
 # The GameShop
 GameShops use the application to:
